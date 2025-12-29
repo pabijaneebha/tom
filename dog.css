@@ -1,0 +1,52 @@
+#ff
+{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    line-height: normal;
+    letter-spacing: 2cap;
+    color:red;
+    font-size:"20"
+    
+    
+    
+    
+} 
+body{
+    background-color:blue;
+    height: 200;
+    width: 300;
+    background-image:url(images.jpg) ;
+    background-size: contain;
+    background-repeat: repeat-y;
+    background-position: 15cap;
+
+    
+} 
+.h
+{
+   text-decoration:underline dotted;
+   letter-spacing: 2cap;
+   color:yellow;
+   border-style:dotted;
+   border:1px solid red;
+   padding: 100px 100px ;
+   margin-left:  15px 15px;
+   position:fixed;
+   top:4px;
+   bottom:5px;
+   right:6px;
+   left:7px;
+
+   
+}
+ol{
+    list-style:lower-alpha;
+}
+ul{
+   list-style:circle; 
+}
+
+
+
+
+
